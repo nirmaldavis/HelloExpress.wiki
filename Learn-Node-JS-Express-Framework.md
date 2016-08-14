@@ -1,7 +1,6 @@
 Welcome to the HelloExpress wiki!
 
-Express
-Fast, unopinionated, minimalist web framework for Node.js
+**Express** - Fast, unopinionated, minimalist web framework for Node.js
 
 [https://expressjs.com/](https://expressjs.com/)
 
